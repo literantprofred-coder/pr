@@ -1,0 +1,10 @@
+import tkinter as tk
+
+root = tk.Tk()
+
+txt = tk.Text(root,
+             high = 5,
+             wide = 30)
+txt.pack()
+root.mainloop()
+    
